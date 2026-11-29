@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Faiz | Cloud Engineer</title>
+<meta name="description" content="Mohammed Faiz: Cloud Engineer in Bengaluru. AWS Certified Data Engineer working on AWS, Azure, Kubernetes, Terraform, Ansible, Docker, cloud and database migrations, and GenAI.">
+<meta property="og:title" content="Mohammed Faiz | Cloud Engineer">
+<meta property="og:description" content="AWS & Azure · Kubernetes · Terraform · Cloud & Database Migrations · GenAI">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b1220'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='30' font-weight='700' fill='%232dd4bf'>MF</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b1220; --bg2: #0f1a2e; --card: #121f36; --line: #1f2f4a;
+    --text: #dbe4f0; --muted: #8a9bb4; --accent: #2dd4bf; --accent2: #38bdf8;
+    --mono: "JetBrains Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Inter, "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(11,18,32,.82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; }
+  .logo { font-family: var(--mono); font-weight: 600; color: var(--accent); }
+  .logo span { color: var(--muted); }
+  nav ul { display: flex; gap: 26px; list-style: none; font-size: 14.5px; color: var(--muted); }
+  nav ul a:hover { color: var(--text); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; transition: transform .15s, background .15s, border-color .15s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--accent); color: #062024; }
+  .btn-primary:hover { background: #5eead4; }
+  .btn-ghost { border: 1px solid var(--line); color: var(--text); }
+  .btn-ghost:hover { border-color: var(--accent); }
+  .btn-sm { padding: 8px 14px; font-size: 14px; }
+
+  /* hero */
+  .hero { position: relative; padding: 96px 0 84px; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; inset: 0; background:
+      radial-gradient(600px 300px at 85% 10%, rgba(45,212,191,.13), transparent 70%),
+      radial-gradient(500px 300px at 10% 90%, rgba(56,189,248,.10), transparent 70%);
+    pointer-events: none; }
+  .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35;
+    background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 44px 44px; mask-image: radial-gradient(ellipse at 70% 30%, #000 10%, transparent 65%); }
+  .hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .eyebrow { font-family: var(--mono); color: var(--accent); font-size: 14px; margin-bottom: 14px; }
+  h1 { font-size: clamp(38px, 6vw, 60px); line-height: 1.05; font-weight: 800; letter-spacing: -1.5px; }
+  h1 .grad { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { margin-top: 18px; font-size: 18px; color: var(--muted); max-width: 560px; }
+  .lead b { color: var(--text); font-weight: 600; }
+  .cta { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .badges { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge { font-size: 12.5px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: rgba(18,31,54,.6); }
+  .badge.on { border-color: rgba(45,212,191,.5); color: var(--accent); }
+
+  .term { background: #070d18; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); font-family: var(--mono); font-size: 13.5px; overflow: hidden; }
+  .term-bar { display: flex; gap: 7px; padding: 12px 14px; border-bottom: 1px solid var(--line); background: #0a1322; }
+  .term-bar i { width: 11px; height: 11px; border-radius: 50%; background: #2a3a55; }
+  .term-bar i:nth-child(1){background:#f87171}.term-bar i:nth-child(2){background:#fbbf24}.term-bar i:nth-child(3){background:#34d399}
+  .term pre { padding: 18px 20px; line-height: 1.75; white-space: pre-wrap; color: #b8c6da; }
+  .p { color: var(--accent); } .k { color: var(--accent2); } .s { color: #fbbf24; } .c { color: #5b6d88; }
+  .cursor { display: inline-block; width: 8px; height: 15px; background: var(--accent); vertical-align: -2px; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* sections */
+  section { padding: 76px 0; border-top: 1px solid var(--line); }
+  .sec-head { margin-bottom: 34px; }
+  .sec-head .num { font-family: var(--mono); color: var(--accent); font-size: 14px; }
+  h2 { font-size: 30px; font-weight: 700; letter-spacing: -.5px; margin-top: 4px; }
+  .sub { color: var(--muted); margin-top: 6px; max-width: 640px; }
+
+  .about { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: start; }
+  .about p { color: #b8c6da; margin-bottom: 14px; font-size: 16.5px; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .stat b { display: block; font-size: 28px; color: var(--accent); font-weight: 800; }
+  .stat span { color: var(--muted); font-size: 14px; }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; transition: border-color .2s, transform .2s; }
+  .card:hover { border-color: rgba(45,212,191,.45); transform: translateY(-3px); }
+  .card h3 { font-size: 17px; margin-bottom: 4px; display: flex; align-items: center; gap: 10px; }
+  .card .ico { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; background: rgba(45,212,191,.12); color: var(--accent); flex-shrink: 0; }
+  .card .ico svg { width: 18px; height: 18px; }
+  .card p { color: var(--muted); font-size: 14.5px; margin: 8px 0 12px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-family: var(--mono); font-size: 12px; padding: 3px 9px; border-radius: 6px; background: #0b1528; border: 1px solid var(--line); color: #a9bad1; }
+
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--accent), var(--line)); }
+  .role { position: relative; margin-bottom: 30px; }
+  .role::before { content: ""; position: absolute; left: -27px; top: 7px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+  .role.past::before { border-color: #3b5577; }
+  .role-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+  .role h3 { font-size: 19px; }
+  .role .when { font-family: var(--mono); font-size: 13px; color: var(--muted); }
+  .role .org { color: var(--accent); font-size: 14.5px; font-weight: 500; }
+  .role ul { margin: 10px 0 0 18px; color: #b8c6da; font-size: 15.5px; }
+  .role li { margin-bottom: 5px; }
+  .chip-up { display: inline-block; font-size: 11.5px; font-family: var(--mono); color: #062024; background: var(--accent); border-radius: 6px; padding: 1px 7px; margin-left: 8px; vertical-align: 2px; }
+
+  .certs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .cert { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .cert .who { font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+  .cert h3 { font-size: 16.5px; margin: 6px 0 10px; line-height: 1.35; }
+  .cert .status { font-size: 13px; }
+  .ok { color: #34d399; } .old { color: var(--muted); }
+
+  .resume-box { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px; background: linear-gradient(120deg, rgba(45,212,191,.12), rgba(56,189,248,.08)); border: 1px solid rgba(45,212,191,.35); border-radius: 18px; padding: 34px; }
+  .resume-box h2 { margin: 0; }
+  .resume-box p { color: var(--muted); margin-top: 6px; }
+
+  .contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .contact-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; transition: border-color .2s; }
+  .contact-card:hover { border-color: var(--accent); }
+  .contact-card small { display: block; color: var(--muted); font-size: 12.5px; font-family: var(--mono); }
+  .contact-card span { font-weight: 600; font-size: 14.5px; word-break: break-all; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 13.5px; font-family: var(--mono); }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+  @media (max-width: 880px) {
+    .hero .wrap, .about { grid-template-columns: 1fr; }
+    .grid3, .certs { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr 1fr; }
+    nav ul { display: none; }
+  }
+  @media (max-width: 560px) {
+    .grid3, .certs, .contact-grid, .stats { grid-template-columns: 1fr; }
+    .hero { padding: 64px 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">~/faiz<span>$</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="Mohammed_Faiz_Resume.pdf" download>Resume ↓</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">$ whoami</div>
+      <h1>Mohammed Faiz<br><span class="grad">Cloud Engineer.</span></h1>
+      <p class="lead">I design, build and migrate cloud infrastructure on <b>AWS</b> and <b>Azure</b>, automate it with <b>Terraform</b> and <b>Ansible</b>, run it on <b>Kubernetes</b>, and add <b>GenAI</b> where it helps.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="Mohammed_Faiz_Resume.pdf" download>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+          Download Resume
+        </a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+      <div class="badges">
+        <span class="badge on">✓ AWS Certified Data Engineer</span>
+        <span class="badge">Azure (AZ-104)</span>
+        <span class="badge">Bengaluru, India</span>
+      </div>
+    </div>
+    <div class="term" aria-hidden="true">
+      <div class="term-bar"><i></i><i></i><i></i></div>
+<pre><span class="p">faiz@cloud</span>:<span class="k">~</span>$ cat profile.yaml
+<span class="k">role</span>: <span class="s">Cloud Engineer</span>
+<span class="k">clouds</span>: [<span class="s">aws</span>, <span class="s">azure</span>]
+<span class="k">iac</span>: [<span class="s">terraform</span>, <span class="s">ansible</span>]
+<span class="k">containers</span>: [<span class="s">docker</span>, <span class="s">kubernetes</span>]
+<span class="k">migrations</span>:
+  - <span class="s">ec2 / vm workloads</span>
+  - <span class="s">mssql · mysql · postgres</span>
+  - <span class="s">mongodb · cassandra</span>
+<span class="k">also</span>: [<span class="s">glue</span>, <span class="s">genai</span>, <span class="s">python</span>]
+<span class="c"># promoted twice in 2 years</span>
+<span class="p">faiz@cloud</span>:<span class="k">~</span>$ <span class="cursor"></span></pre>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">01.</div><h2>About me</h2></div>
+    <div class="about">
+      <div>
+        <p>I'm a Cloud Engineer at Rapyder Cloud Solutions in Bengaluru. I work on client cloud environments end to end: designing the architecture, building it as code, migrating workloads and databases into it, and keeping it healthy.</p>
+        <p>I started as a Cloud Trainee in July 2024 and was promoted twice in two years. Along the way I've worked across AWS and Azure infrastructure, Kubernetes operations, database migrations across five engines, data pipelines with AWS Glue, and GenAI / LLM solutions.</p>
+        <p>I like turning manual, error-prone work into repeatable, automated infrastructure.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2+ yrs</b><span>hands-on cloud engineering</span></div>
+        <div class="stat"><b>2×</b><span>promoted since joining</span></div>
+        <div class="stat"><b>5</b><span>database engines migrated</span></div>
+        <div class="stat"><b>2</b><span>clouds: AWS &amp; Azure</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">02.</div><h2>What I work with</h2><p class="sub">Tools I use day to day on client infrastructure.</p></div>
+    <div class="grid3">
+      <div class="card">
+        <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19h11.5z"/></svg></span>Cloud Platforms</h3>
+        <p>Designing and running client environments across both major clouds.</p>
+        <div class="tags"><span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">VPC</span><span class="tag">IAM</span><span class="tag">S3</span><span class="tag">RDS</span><span class="tag">Azure</span></div>
+      </div>
+      <div class="card">
+        <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span>Infrastructure as Code</h3>
+        <p>Provisioning and configuring infrastructure as repeatable code.</p>
+        <div class="tags"><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Python</span><span class="tag">Bash</span></div>
+      </div>
+      <div class="card">
+        <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg></span>Containers &amp; CI/CD</h3>
+        <p>Containerising apps and keeping Kubernetes clusters healthy.</p>
+        <div class="tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">CI/CD</span></div>
+      </div>
+      <div class="card">
+        <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.7-4 3-9 3s-9-1.3-9-3M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/></svg></span>Databases &amp; Migration</h3>
+        <p>Planning, cutting over and validating workload and database migrations.</p>
+        <div class="tags"><span class="tag">MSSQL</span><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Cassandra</span></div>
+      </div>
+      <div class="card">
+        <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-6"/></svg></span>Data Engineering</h3>
+        <p>Building data pipelines on AWS's data services.</p>
+        <div class="tags"><span class="tag">AWS Glue</span><span class="tag">ETL</span><span class="tag">Data pipelines</span></div>
+      </div>
+      <div class="card">
+        <h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-5 3.6L16.2 20 12 16.5 7.8 20 9 13.6 4 10l6.1-1.2z"/></svg></span>GenAI &amp; System Design</h3>
+        <p>Integrating LLMs into cloud solutions and designing for scale and cost.</p>
+        <div class="tags"><span class="tag">LLMs</span><span class="tag">GenAI</span><span class="tag">System design</span><span class="tag">Linux</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">03.</div><h2>Experience</h2></div>
+    <div class="timeline">
+      <div class="role">
+        <div class="role-head"><h3>Cloud Engineer <span class="chip-up">↑ promoted</span></h3><span class="when">Jul 2026 – Present</span></div>
+        <div class="org">Rapyder Cloud Solutions · Bengaluru</div>
+        <ul>
+          <li>Design and deliver cloud architectures on AWS and Azure for client workloads, covering networking, compute, storage and security.</li>
+          <li>Lead database and workload migrations across MSSQL, MySQL, PostgreSQL, MongoDB and Cassandra, from planning and cutover through validation.</li>
+          <li>Operate and troubleshoot Kubernetes clusters: diagnose failing pods, nodes and deployments.</li>
+          <li>Build and integrate GenAI / LLM-based solutions; contribute to system design reviews for scalability, reliability and cost.</li>
+        </ul>
+      </div>
+      <div class="role past">
+        <div class="role-head"><h3>Associate Cloud Engineer <span class="chip-up">↑ promoted</span></h3><span class="when">Jan 2025 – Jun 2026</span></div>
+        <div class="org">Rapyder Cloud Solutions · Bengaluru</div>
+        <ul>
+          <li>Provisioned and managed AWS and Azure infrastructure using Terraform, with Ansible for configuration management.</li>
+          <li>Migrated EC2 / VM workloads and databases between environments with minimal downtime.</li>
+          <li>Containerised applications with Docker and supported deployment through CI/CD pipelines.</li>
+          <li>Built data pipelines with AWS Glue and automated routine operations with Python.</li>
+        </ul>
+      </div>
+      <div class="role past">
+        <div class="role-head"><h3>Cloud Trainee</h3><span class="when">Jul 2024 – Dec 2024</span></div>
+        <div class="org">Rapyder Cloud Solutions · Bengaluru</div>
+        <ul>
+          <li>Trained on core AWS and Azure services, Linux administration, networking and IAM; supported client builds and migrations.</li>
+          <li>Earned Microsoft Azure Administrator (AZ-104) during the traineeship.</li>
+        </ul>
+      </div>
+      <div class="role past">
+        <div class="role-head"><h3>Education: B.Tech, Computer Science</h3><span class="when">2020 – 2024</span></div>
+        <div class="org">HKBK Group of Institutions · Bengaluru</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">04.</div><h2>Certifications</h2></div>
+    <div class="certs">
+      <div class="cert">
+        <div class="who">Amazon Web Services</div>
+        <h3>AWS Certified Data Engineer – Associate</h3>
+        <div class="status ok">● Active · Mar 2026 – Mar 2029</div>
+      </div>
+      <div class="cert">
+        <div class="who">Microsoft</div>
+        <h3>Azure Administrator Associate (AZ-104)</h3>
+        <div class="status old">Earned Dec 2024</div>
+      </div>
+      <div class="cert">
+        <div class="who">Google Cloud</div>
+        <h3>Skill Badge: Create and Manage Cloud Resources</h3>
+        <div class="status old">Earned Jan 2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="resume-box">
+      <div>
+        <h2>Want the full picture?</h2>
+        <p>A one-page PDF with my experience, skills and certifications.</p>
+      </div>
+      <a class="btn btn-primary" href="Mohammed_Faiz_Resume.pdf" download>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+        Download Resume (PDF)
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><div class="num">05.</div><h2>Get in touch</h2><p class="sub">Happy to talk cloud, DevOps and platform engineering.</p></div>
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:iammohammedfaiz7@gmail.com"><small>email</small><span>iammohammedfaiz7@gmail.com</span></a>
+      <a class="contact-card" href="tel:+916360882262"><small>phone</small><span>+91 63608 82262</span></a>
+      <a class="contact-card" href="https://www.linkedin.com/in/mohammed-faiz-/" target="_blank" rel="noopener"><small>linkedin</small><span>in/mohammed-faiz-</span></a>
+      <a class="contact-card" href="https://github.com/Faiz-k" target="_blank" rel="noopener"><small>github</small><span>Faiz-k</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mohammed Faiz</span>
+    <span>hosted on github pages</span>
+  </div>
+</footer>
+
+</body>
+</html>
